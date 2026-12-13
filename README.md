@@ -5,7 +5,7 @@
 [![Python 3.12](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![NumPy](https://img.shields.io/badge/NumPy-Vectorized-013243?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org/)
 [![Pytest](https://img.shields.io/badge/Tests-10%20Passed-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)](https://pytest.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg?style=for-the-badge)](LICENSE)
 
 <br/>
 
@@ -194,7 +194,7 @@ How does the mammalian neocortex perform representation learning without global 
 ```
 feedforward/
 ├── .gitignore                              # Git ignore rules
-├── LICENSE                                 # MIT License
+├── LICENSE                                 # Apache License 2.0
 ├── requirements.txt                        # Minimal dependencies (NumPy, Matplotlib, Pytest)
 ├── setup_env.sh                            # Automated venv initialization
 ├── FEEDFORWARD_NEURAL_NETWORK.md           # Full mathematical & computational treatise
@@ -238,5 +238,6 @@ For a rigorous mathematical derivation of multivariate chain rule Jacobians, the
 
 ---
 
-## 📄 License
-This project is open source and available under the [MIT License](LICENSE).
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
